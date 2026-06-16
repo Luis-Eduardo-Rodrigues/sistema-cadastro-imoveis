@@ -6,6 +6,12 @@
 
 - A aplicação permite realizar o cadastro e o gerenciamento de imóveis, possibilitando a manipulação e consulta das informações armazenadas por meio de um menu interativo no terminal.
 
+## Funcionalidades
+
+- Cadastro de imóveis.
+- Listagem completa dos imóveis cadastrados.
+- Atualização de Status (Alugado ou Disponível).
+
 ### Integrantes: <br>
 
 - Luis Eduardo Rodrigues <br>
